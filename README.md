@@ -52,4 +52,3 @@ This project is developed as part of research within the Department of Informati
 
 👤 **Developer**
 Umama Noor
-Program: Artificial Intelligence
