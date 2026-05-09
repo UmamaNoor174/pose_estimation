@@ -12,7 +12,7 @@ Pose estimation is a crucial task in computer vision that identifies the orienta
 * **Live Webcam Integration:** Direct stream processing with automated resource management.
 
 ## 🛠️ Technical Stack
-* **Language:** Python 3.x
+* **Language:** Python 3.11
 * **Core Libraries:**
     * `OpenCV`: For video capturing, frame processing, and window rendering.
     * `MediaPipe`: For advanced pose detection and landmark estimation.
